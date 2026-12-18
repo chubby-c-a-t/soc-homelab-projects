@@ -2,7 +2,7 @@
 
 This repository contains practical security operations homelabs that I have configured, tested and documented independently.
 
-Unlike my investigations using platforms such as TryHackMe and LetsDefend, these projects focus on building environments and implementing detection workflows directly. The work demonstrates practical experience with security telemetry, SIEM configuration, KQL, detection engineering, incident investigation and response automation.
+These projects focus on building environments and implementing detection workflows directly. The work demonstrates practical experience with security telemetry, SIEM configuration, KQL, detection engineering, incident investigation and response automation.
 
 The repository was initially created during my preparation for the Microsoft SC-200 Security Operations Analyst exam, which I have since passed. It will also provide a central location for future SOC and cloud-security homelabs.
 
