@@ -12,7 +12,7 @@ The repository was initially created during my preparation for the Microsoft SC-
 
 This homelab uses a local Windows 11 virtual machine connected to Microsoft Sentinel through Azure Arc and Azure Monitor Agent.
 
-The projects progress from building the underlying telemetry pipeline to implementing an end-to-end detection and automated triage workflow.
+The project starts with building the underlying telemetry pipeline which is then followed by implementation of an end-to-end detection and automated triage workflow.
 
 | Project | Focus |
 | :--- | :--- |
